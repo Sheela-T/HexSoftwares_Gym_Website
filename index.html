@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronCore Gym</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">IronCore</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <!-- <li><a href="#contact">Contact</a></li> -->
+            </ul>
+            <div class="menu-toggle">☰</div>
+            <button id="themeToggle">Theme</button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1><strong> Build Your Strongest Self </strong></h1>
+            <h1>No excuses. Just results.</h1><br>
+            <a href="#plans" class="btn">Start Now</a>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>We are dedicated to helping you achieve your fitness goals with expert trainers and world-class equipment.
+        </p>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Facilities -->
+    <section id="facilities" class="section">
+        <h2>Facilities</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-dumbbell"></i>
+                <h3>Modern Equipment</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Cardio Zone</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-weight-hanging"></i>
+                <h3>Weight Training</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-lock"></i>
+                <h3>Locker Rooms</h3>
+            </div>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <h2>Services</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-user"></i>
+                <h3>Personal Training</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-users"></i>
+                <h3>Group Classes</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-apple-alt"></i>
+                <h3>Diet Plans</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=80">
+                <i class="fas fa-bolt"></i>
+                <h3>Strength Coaching</h3>
+            </div>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Plans -->
+    <section id="plans" class="section">
+        <h2>Membership Plans</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-seedling"></i>
+                <h3>Basic</h3>
+                <p>₹999/month</p>
+            </div>
+            <div class="card highlight">
+                <i class="fas fa-fire"></i>
+                <h3>Pro</h3>
+                <p>₹1999/month</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-crown"></i>
+                <h3>Elite</h3>
+                <p>₹2999/month</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <h2>Testimonials</h2>
+        <div class="slider">
+            <div class="slide active">"Amazing transformation!"</div>
+            <div class="slide">"Best gym ever!"</div>
+            <div class="slide">"Trainers are top-notch."</div>
+            <div class="slide">"Lost 10kg in 3 months!"</div>
+            <div class="slide">"Best trainers I've ever worked with."</div>
+            <div class="slide">"Clean space and powerful vibe."</div>
+        </div>
+        <div class="slider-controls">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Contact -->
+    <!-- <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Name" id="name">
+            <input type="email" placeholder="Email" id="email">
+            <textarea placeholder="Message" id="message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="formMessage"></p>
+    </section> -->
+
+    <footer>
+        <p>© 2026 IronCore Gym</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
